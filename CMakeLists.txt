@@ -25,7 +25,7 @@
 
 cmake_minimum_required(VERSION 3.20)
 
-set(APP_NAME OpenGD)
+set(APP_NAME UberiDash)
 
 project(${APP_NAME})
 
